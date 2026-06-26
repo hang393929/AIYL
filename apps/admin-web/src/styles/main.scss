@@ -1,0 +1,28 @@
+:root {
+  --app-primary: #48a995;
+  --app-primary-dark: #257d70;
+  --app-blue: #4b8fd8;
+  --app-bg: #f7f6f1;
+  --app-border: #dfe5e1;
+  --app-text: #1f2d2b;
+  --app-muted: #6f7f7b;
+  font-family:
+    Inter, "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--app-text);
+  background: var(--app-bg);
+}
+
+.page-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+

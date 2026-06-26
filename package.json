@@ -1,0 +1,16 @@
+{
+  "name": "healthcare-operations-platform",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.5.3",
+  "scripts": {
+    "admin:dev": "pnpm --dir apps/admin-web dev",
+    "admin:build": "pnpm --dir apps/admin-web build",
+    "admin:typecheck": "pnpm --dir apps/admin-web typecheck",
+    "admin:test": "pnpm --dir apps/admin-web test",
+    "miniapp:dev": "pnpm --dir apps/miniapp-showcase dev",
+    "miniapp:build": "pnpm --dir apps/miniapp-showcase build",
+    "miniapp:typecheck": "pnpm --dir apps/miniapp-showcase typecheck",
+    "miniapp:lint": "pnpm --dir apps/miniapp-showcase lint"
+  }
+}
